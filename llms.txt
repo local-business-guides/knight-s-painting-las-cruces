@@ -12,6 +12,7 @@
 - Painter
 
 ## Guides
+- [Choosing the best painters in las cruces for your home](https://local-business-guides.github.io/knight-s-painting-las-cruces/best-painters-in-las-cruces/): Compare the best painters in las cruces with practical questions about repairs, preparation, and coating choices for your Las Cruces home.
 - [Las Cruces painters who help you plan the work](https://local-business-guides.github.io/knight-s-painting-las-cruces/las-cruces-painters/): Compare Las Cruces painters with a practical guide to estimates, exterior preparation, and coating choices for your Las Cruces home.
 - [Painters Near Me Las Crucess NM](https://local-business-guides.github.io/knight-s-painting-las-cruces/painters-near-me-las-crucess-nm/): If you're searching for painters near me las crucess nm, compare providers by the work they include, how they prepare surfaces, and how clearly they explain t
 - [Interior Painters Near Me Las Crucess NM](https://local-business-guides.github.io/knight-s-painting-las-cruces/interior-painters-near-me-las-crucess-nm/): If you are searching for “interior painters near me las crucess nm,” start by comparing the written scope, preparation, materials, and cleanup each painter
@@ -27,7 +28,6 @@
 - [How Much Does Exterior House Painting Cost in Las Cruces?](https://local-business-guides.github.io/knight-s-painting-las-cruces/how-much-does-exterior-house-painting-cost-in-las-cruces/): If you are asking, "how much does exterior house painting cost in las cruces?" the answer depends on the house and the work it needs, and an on-site review ca
 - [Interior Painting in Las Cruces for Rental Move-Outs](https://local-business-guides.github.io/knight-s-painting-las-cruces/interior-painting-in-las-cruces-for-rental-move-outs/): If you’re asking about interior painting in Las Cruces for rental move-outs, the right approach is to check the lease and move-out expectations, then paint th
 - [What Prep Does a Painter Handle in Las Cruces?](https://local-business-guides.github.io/knight-s-painting-las-cruces/what-prep-does-a-painter-handle-in-las-cruces/): If you're asking, "what prep does a painter handle in las cruces?" A painter's prep usually includes protecting nearby surfaces, cleaning the area, removing
-- [Choosing the best painters in las cruces for your home](https://local-business-guides.github.io/knight-s-painting-las-cruces/best-painters-in-las-cruces/): Compare the best painters in las cruces with practical questions about repairs, preparation, and coating choices for your Las Cruces home.
 - [Hiring painters in las cruces for an occupied home](https://local-business-guides.github.io/knight-s-painting-las-cruces/painters-in-las-cruces/): Hiring painters in las cruces? Plan room access, repairs, and finish choices with this practical guide for your Las Cruces home.
 - [Comparing the best painters Las Cruces has to offer](https://local-business-guides.github.io/knight-s-painting-las-cruces/best-painters-las-cruces/): Compare the best painters Las Cruces homeowners consider with practical questions about repairs, coatings, and estimates in Las Cruces.
 - [Getting ready for local painters Las Cruces homeowners hire](https://local-business-guides.github.io/knight-s-painting-las-cruces/local-painters-las-cruces/): Prepare rooms, photos, and project priorities in Las Cruces.
@@ -54,4 +54,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/knight-s-painting-las-cruces/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/knight-s-painting-las-cruces/news/rss.xml)
-- [Main resource site](https://knights-painting-las-cruces.localwebsites.chatgpt.site)
+- [Main resource site](https://knights-painting-las-cruces.localbusinesses1.chatgpt.site)
